@@ -34,9 +34,9 @@ const Header = () => {
             {links}
           </ul>
         </div>
-        <div className="navbar-end">
-        <Link to="/login"> <button className='btn btn-secondary btn-outline'>Login</button></Link>
-        <Link to="/register"> <button className='btn btn-secondary btn-outline'>Register</button></Link>
+        <div className="navbar-end gap-2 mr-2">
+        <Link to="/login"> <button className='btn btn-secondary btn-outline text-white'>Login</button></Link>
+        <Link to="/register"> <button className='btn btn-secondary btn-outline text-white'>Register</button></Link>
         </div>
       </div>
     );
