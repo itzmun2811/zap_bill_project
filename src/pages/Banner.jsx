@@ -5,7 +5,7 @@ import banner from "..//assets/wire-transfer-young-man-using-his-smartphone-lapt
 
 const Banner = () => {
     return (
-        <div className='w-11/12 mx-auto mt-8 pt-4 bg-gradient-to-r from-blue-950 to-white... shadow-2xl'>
+        <div className='w-11/12 rounded mx-auto mt-8 pt-4 bg-gradient-to-r from-blue-950 to-white... shadow-2xl'>
            <div className="flex justify-between">
            <div className='p-10 space-y-4 w-1/2'>
            <h1 className='font-title font-semibold
@@ -17,8 +17,8 @@ const Banner = () => {
              </p>
               <button className='btn btn-outline btn-secondary p-4 mb-4 text-white'>Learn More</button>
            </div>
-           <div className='w-1/2 rounded-3xl p-5 shadow-xl'>
-            <img className='p-4 rounded' src={banner} alt="" />
+           <div className='w-1/2 rounded-3xl p-5 shadow-xl m-6'>
+            <img className='p-4 rounded mb-2' src={banner} alt="" />
            </div>
            </div>
      
