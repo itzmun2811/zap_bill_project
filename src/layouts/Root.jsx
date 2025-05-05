@@ -7,7 +7,7 @@ const Root = () => {
     return (
         <div>
              <Header></Header>
-             <div className='min-h-screen'>
+             <div >
              <Outlet></Outlet>
              </div>
             

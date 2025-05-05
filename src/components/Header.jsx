@@ -1,16 +1,16 @@
 import React from 'react';
-import logo from "../assets/cash-payment-icon-5.png"
-import { NavLink } from 'react-router';
+import logo from "../assets/img1.png"
+import { Link, NavLink } from 'react-router';
 
 const Header = () => {
     const links =  <div className='flex gap-4'>
-    <NavLink to="/">Home</NavLink>
-    <NavLink to="/bills">My Bills</NavLink>
-    <NavLink to="/profile">My Profile</NavLink>
-    <NavLink to="/register">Register</NavLink>
+    <NavLink className="font-semibold text-blue-950" to="/">Home</NavLink>
+    <NavLink className="font-semibold text-blue-950" to="/bills">My Bills</NavLink>
+    <NavLink className="font-semibold text-blue-950" to="/profile">My Profile</NavLink>
+    
     </div>
     return (
-        <div className="navbar bg-base-100 shadow-sm">
+        <div className="navbar rounded shadow-xl w-11/12 mx-auto p-1 bg-gradient-to-r  from-base-200 to-blue-900 ... ">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -22,8 +22,12 @@ const Header = () => {
              {links}
             </ul>
           </div>
-          <img className='w-[70px] text-cyan-800' src={logo} alt="" />
-          <a className="btn btn-ghost text-xl font-titletext-cyan-800 ">Zap Bill</a>
+         <div className='flex gap-0 items-center justify-center'>
+         <img className='w-[70px] text-cyan-800' src={logo} alt="" />
+         <a className="btn btn-ghost text-xl font-title text-black ">
+            Zap_Bill</a>
+            
+         </div>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
@@ -31,7 +35,8 @@ const Header = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn">Button</a>
+        <Link to="/login"> <button className='btn btn-secondary btn-outline'>Login</button></Link>
+        <Link to="/register"> <button className='btn btn-secondary btn-outline'>Register</button></Link>
         </div>
       </div>
     );
