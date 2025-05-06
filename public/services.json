@@ -1,0 +1,93 @@
+[
+    {
+      "title": "Electricity Bill Payment",
+      "image": "../src/assets/electricity-bill-.jpg",
+      "features": [
+        "Instant bill payment for DESCO, NESCO, PDB, and BPDB",
+        "24/7 service availability",
+        "Supports prepaid and postpaid meters",
+        "Secure and encrypted transactions"
+      ]
+    },
+    {
+      "title": "Water Bill Payment",
+      "image": "../src/assets/waterbill.png",
+      "features": [
+        "Pay WASA and municipal water bills",
+        "Receive digital payment receipts",
+        "View billing history",
+        "Easy complaint tracking"
+      ]
+    },
+    {
+      "title": "Gas Bill Payment",
+      "image": "../src/assets/gasbill.webp",
+      "features": [
+        "Pay TITAS and other regional gas bills",
+        "Monthly usage tracking",
+        "SMS and email payment alerts",
+        "No service charges"
+      ]
+    },
+    {
+      "title": "Mobile Recharge",
+      "image": "../src/assets/mb.png",
+      "features": [
+        "All operators supported (GP, Robi, Banglalink, Teletalk)",
+        "Instant top-up confirmation",
+        "Auto-recharge feature available",
+        "Recharge history view"
+      ]
+    },
+    {
+      "title": "Internet Bill Payment",
+      "image": "../src/assets/net-bill.webp",
+      "features": [
+        "Pay broadband and ISP bills",
+        "Scheduled payment support",
+        "Supports popular ISPs in Bangladesh",
+        "Transaction summaries available"
+      ]
+    },
+    {
+      "title": "TV & Entertainment",
+      "image": "../src/assets/tv.webp",
+      "features": [
+        "Pay bills for Dish, Akash, RealVU, etc.",
+        "Monthly reminders",
+        "View channels & package history",
+        "Family-friendly filtering"
+      ]
+    },
+    {
+      "title": "Tuition & School Fees",
+      "image": "../src/assets/tuition.jpg",
+      "features": [
+        "Pay tuition for partnered institutions",
+        "Generate fee invoices",
+        "One-click semester payment",
+        "Payment history per student"
+      ]
+    },
+    {
+      "title": "E-Commerce Payments",
+      "image": "../src/assets/shop.jpeg",
+      "features": [
+        "Pay directly from your wallet",
+        "Track all orders and payments",
+        "Cashback on select merchants",
+        "Secure OTP-based checkout"
+      ]
+    },
+    {
+      "title": "Government Fees",
+      "image": "../src/assets/gov.png",
+      "features": [
+        "Pay taxes, challans, and license fees",
+        "Track GR and transaction ID",
+        "Auto-fill recurring fields",
+        "Integrated with Bangladesh Gov API"
+      ]
+    }
+  ]
+  

@@ -14,12 +14,14 @@ const IconCard = () => {
              text-3xl text-center mt-12 pt-10'>Simplify Your Billing Method </h1>
              <p className='text-center pb-10'>Click A Card to Pay Bill</p>
 
-<Marquee className=' border-white shadow-2xl p-5 bg-gradient-to-r from-blue-950 to-white'>
 
-
+ <div className='grid grid-cols-1 lg:grid-cols-4'>
+<div className='shadow-2xl p-5 bg-gradient-to-r from-blue-950 to-white'>
 <Link to="/bills">
 <img className='w-[200px] object-contain mb-5 mx-4' src={card1} alt="" />
 </Link>
+</div>
+
 <Link to="/bills">
 <img className='w-[200px] object-contain mb-5 mx-4' src={card3} alt="" />
 </Link>
@@ -29,31 +31,8 @@ const IconCard = () => {
 <Link to="/bills">
 <img className='w-[200px] object-contain mb-5 mx-4' src={card4} alt="" />
 </Link>
-
-</Marquee>
-
-
-
-             {/* <div className='grid grid-cols-1 lg:grid-cols-4'> */}
-             {/* <marquee width="100%" direction="right" height="100px" scrollamount="5" behavior="scroll">
-               <img className='w-[200px] mb-5 mx-4' src={card1} alt="" />
-               <img className='w-[200px] mb-5 mx-4' src={card2} alt="" />
-            </marquee> */}
-             
-             
-             {/* </div> */}
-             {/* <marquee width="60%" direction="right" height="100px">
-             <div className='mb-8 pb-8'>
-                <img className='w-[200px] mb-5' src={card3} alt="" />
-             </div>
-</marquee>
-             <marquee width="60%" direction="right" height="100px">
-             <div className='mb-8 pb-8'>
-                <img className='w-[200px] mb-5' src={card4} alt="" />
-             </div>
-</marquee> */}
-             
-            </div>
+</div>
+</div>
         </div>
     );
 };
