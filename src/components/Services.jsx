@@ -21,12 +21,12 @@ const Services = () => {
              </p>
             </div>
 
-            <div className='grid grid-cols-1 lg:grid-cols-3 gap-6 text-white'>
+            <div className='grid grid-cols-1 lg:grid-cols-3 gap-6 text-white mb-8'>
             {
                 services.map(service=>
-                    <div className='p-6 shadow bg-gradient-to-l from-blue-950 to-gray-400 rounded-xl'>
+                    <div className='p-2 shadow bg-gradient-to-l from-blue-950 to-gray-400 rounded-xl'>
                     <h1 className='text-center pt-4 text-xl pb-3'>{service.title}</h1>
-                    <div className='flex gap-5'>
+                    <div className='flex gap-3'>
                         <div className='w-1/2 p-4 shadow-2xl'>
                         <img className='h-[200px] w-3/4 object-contain' src={service.image} alt="" />
                         </div>

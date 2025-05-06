@@ -15,7 +15,7 @@ import { RxDotFilled } from "react-icons/rx";
 
 const Carousel = () => {
     return (
-        <div className='mb-10 pb-14'>
+        <div className='mb-8 pb-8'>
             <div className='shadow mb-6 mt-6'>
             <h1 className='font-title font-semibold
              text-3xl text-center mt-6'>Our Trustworthy Partners</h1>
