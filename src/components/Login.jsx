@@ -1,17 +1,28 @@
-import { AuthCredential } from 'firebase/auth/web-extension';
+
 import React, { use } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate, useNavigation } from 'react-router';
 import { AuthContext } from '../context/AuthContext';
+import Swal from 'sweetalert2';
 
 const Login = () => {
     const {logInUser} =use(AuthContext);
+    const location = useLocation();
+    const navigate = useNavigate();
+  
+
         const handleLogIn = (e)=>{
             e.preventDefault();
             const email = e.target.email.value;
             const password = e.target.password.value;
             logInUser(email,password)
             .then(result=>{
-                console.log(result.user)
+                console.log(result.user);
+                 Swal.fire({
+            title: " Welcome! You've logged in successfully.",
+            icon: "success",
+            draggable: true});
+                navigate(location?.state || "/")
+         
              })
              .catch(error=>{
                 console.log(error)
@@ -34,7 +45,7 @@ const Login = () => {
                        <label className="label">Password</label>
                        <input type="password" name='password' className="input pb-1" placeholder="Password" />
                        <div><a className="link link-hover">Forgot password?</a></div>
-                       <button className="btn btn-primary w-full mt-4 mb-4">Login</button>
+                       <button type='submit' className="btn btn-primary w-full mt-4 mb-4">Login</button>
        
                        <p>New To This Website !! <Link to="/register" className='text-blue-400 font-bold m-1'>Register</Link>Now</p>
                      </form>

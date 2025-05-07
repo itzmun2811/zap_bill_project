@@ -8,6 +8,7 @@ import Profile from "../pages/Profile";
 import Register from "../components/Register";
 import Login from "../components/Login";
 import BillDetails from "../pages/BillDetails";
+import PrivateRoute from "./PrivateRoute";
 
 export const router = createBrowserRouter([
     {
@@ -20,17 +21,19 @@ export const router = createBrowserRouter([
       },
     {
       path:"/bills",
-      element:<Bills></Bills>,
+      element:<PrivateRoute>
+        <Bills></Bills>
+      </PrivateRoute>,
       loader:()=> fetch("/bills.json")
     },
     {
       path:"/billDetails/:id",
-      element:<BillDetails></BillDetails>,
+      element:<PrivateRoute><BillDetails></BillDetails></PrivateRoute>,
       loader:()=> fetch("/bills.json")
     },
     {
       path:"/profile",
-      element:<Profile></Profile>
+      element:<PrivateRoute><Profile></Profile></PrivateRoute>
     },
     {
       path:"/register",

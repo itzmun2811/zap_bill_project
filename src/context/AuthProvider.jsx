@@ -5,34 +5,45 @@ import { auth } from '../firebase/firebase.init';
 
 const AuthProvider = ({children}) => {
    const [user,setUser] =useState(null);
+   const [loading,setLoading] = useState(true);
+   const [balance,setBalance] = useState(10000);
 
     const createUser =(email,password)=>{
+        setLoading(true);
         return createUserWithEmailAndPassword(auth,email,password);
+
     
     }
     const logInUser =(email,password)=>{
+        setLoading(true);
         return signInWithEmailAndPassword (auth,email,password)
     }
     const signOutUser=()=>{
-        signOut(auth)
+       return signOut(auth);
     }
+    
   useEffect(()=>{
-    const unSubscribe=onAuthStateChanged(auth,(currentUser)=>{
+    const unSubscribe= onAuthStateChanged(auth,(currentUser)=>{
         if(currentUser){
         console.log("user is here",currentUser);
         setUser(currentUser);
+        setLoading(false);
         }
         else{
-      console.log("no user found")
+      console.log("no user found");
         }
         return ()=>{
-            unSubscribe()
+            unSubscribe();
         }
     })
     
   },[]) 
     const userInfo ={
      user,
+     loading,
+     balance,
+     setBalance,
+     setUser,
      createUser,
      logInUser,
      signOutUser

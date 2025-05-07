@@ -21,7 +21,7 @@ const Services = () => {
              </p>
             </div>
 
-            <div className='grid grid-cols-1 lg:grid-cols-3 gap-6 text-white mb-8'>
+            <div className=' grid grid-cols-1 lg:grid-cols-3 gap-6 text-white mb-8'>
             {
                 services.map(service=>
                     <div className='p-2 shadow bg-gradient-to-l from-blue-950 to-gray-400 rounded-xl'>

@@ -1,11 +1,15 @@
 import React, { use } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../context/AuthContext';
+import Swal from 'sweetalert2';
 
 const Register = () => {
 
    const {createUser,user}=use(AuthContext);
-   console.log(user)
+   const location = useLocation();
+   const navigate = useNavigate();
+
+
     const handleSignIn = (e)=>{
      e.preventDefault();
      const name = e.target.name.value;
@@ -14,7 +18,12 @@ const Register = () => {
      const password = e.target.password.value;
      createUser(email,password)
      .then(result=>{
-        console.log(result.user)
+        console.log(result.user);
+        Swal.fire({
+        title: " Hooray! You've successfully registered. Let's get started!!!",
+        icon: "success",
+        draggable: true})
+        navigate(location?.state || "/")
      })
      .catch(error=>{
         console.log(error)
@@ -41,7 +50,7 @@ const Register = () => {
                 <label className="label">Password</label>
                 <input type="password" name='password' className="input" placeholder="Password" />
                 
-                <button className="btn btn-primary w-full mt-4 mb-4">Register</button>
+                <button type='submit' className="btn btn-primary w-full mt-4 mb-4">Register</button>
 
                 <p>Already have an account? <Link to="/login" className='text-blue-400 font-bold m-1'>Login</Link>Now</p>
               </form>

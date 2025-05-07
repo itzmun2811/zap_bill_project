@@ -1,19 +1,26 @@
 import React, { use } from 'react';
 import logo from "../assets/img1.png"
-import { Link, NavLink } from 'react-router';
+import { Link, NavLink, useNavigate } from 'react-router';
 import { AuthContext } from '../context/AuthContext';
 
 const Header = () => {
-   const {user,signOutUser}=use(AuthContext);
+   const {user,setUser,signOutUser,balance}=use(AuthContext);
+   const navigate = useNavigate();
+
+
    
    const handleSignOut=()=>{
     signOutUser()
     .then(()=>{
-
+     console.log("no user")
+     setUser(null);
     })
    .catch(()=>{
-
+  console.log("ctach error")
    })
+  
+   navigate('/login');
+   
    }
 
     const links =  <div className='flex gap-4'>
@@ -21,6 +28,7 @@ const Header = () => {
     <NavLink className="font-semibold text-blue-950" to="/bills">My Bills</NavLink>
     <NavLink className="font-semibold text-blue-950" to="/profile">My Profile</NavLink>
     
+   
     </div>
     return (
         <div className="navbar rounded shadow-xl w-11/12 mx-auto p-1 bg-gradient-to-r  from-base-200 to-blue-900 ... ">
@@ -48,16 +56,40 @@ const Header = () => {
           </ul>
         </div>
         <div className="navbar-end gap-2 mr-2">
-         {
-          user ?  
-          (<button onClick={handleSignOut} className='btn btn-secondary 
-          btn-outline text-white'>LogOUT</button>):  
-          (<Link to="/login"> <button className='btn btn-secondary
-             btn-outline text-white'>Login</button></Link>)
-         
-         }
-        {/* <Link to="/login"> <button className='btn btn-secondary btn-outline text-white'>Login</button></Link> */}
-        <Link to="/register"> <button className='btn btn-secondary btn-outline text-white'>Register</button></Link>
+
+        {user ? 
+    
+  (<div className="dropdown dropdown-end">
+  <div tabIndex={0} role="button" className="avatar btn m-1 ">
+    
+    <img className='w-24 rounded-full' src={user.photoURL} alt="" />
+    
+  </div>
+  <ul tabIndex={0} className="dropdown-content menu bg-base-100 rounded-box
+   z-1 w-[180px] p-4 mb-4 pb-4  shadow-sm">
+    <li>Balance = {balance} tk</li>
+    <li>
+    <button onClick={() => 
+            handleSignOut()} className='btn btn-primary 
+     text-white mt-4 '>Logout</button>
+
+    </li>
+  </ul>
+   </div>  )            : 
+   
+   <>
+         <Link to="/login"> <button className='btn btn-secondary
+             btn-outline text-white'>Login</button></Link>
+
+         <Link to="/register"> <button className=
+        'btn btn-secondary btn-outline text-white'>Register</button></Link>
+</>
+    
+    
+    }
+
+
+
         </div>
       </div>
     );

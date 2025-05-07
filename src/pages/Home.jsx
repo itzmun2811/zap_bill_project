@@ -16,8 +16,9 @@ const Home = () => {
            <Carousel></Carousel>
            <IconCard></IconCard>
            <Services></Services>
-           <FaqSection></FaqSection>
            <Reviews></Reviews>
+           <FaqSection></FaqSection>
+    
         </div>
     );
 };

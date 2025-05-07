@@ -18,7 +18,7 @@ const Reviews = () => {
  
     return (
         <div>
-             <div className='shadow w-11/12 mx-auto text-center p-3'>
+             <div className='shadow w-11/12 mx-auto text-center p-3 bg-base-300'>
              <h1 className='border-b text-orange-600 p-1 shadow mt-2'>--What Our Client Says--</h1>
              <h1 className='text-2xl font-bold border-b mb-8 p-2'>Testimonials</h1>
              </div>
