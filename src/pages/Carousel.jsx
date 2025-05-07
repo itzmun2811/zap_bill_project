@@ -1,6 +1,6 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination} from 'swiper/modules';
+import { Autoplay} from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -24,11 +24,10 @@ const Carousel = () => {
              </p>
             </div>
 <Swiper
-  modules={[Navigation, Pagination]}
-  spaceBetween={50}
+  modules={[Autoplay]}
+  spaceBetween={30}
   slidesPerView={1}
-  navigation
-  pagination={{ clickable: true }}
+  autoplay={{delay:3000}}
 
   className=" h-72 bg-gradient-to-r to-blue-950 from-white w-11/12 mx-auto mt-10 pt-10 mb-14 pb-12"
 > 
@@ -259,12 +258,12 @@ const Carousel = () => {
 
 
 
-<div className="card w-[450px] h-64 bg-gradient-to-t from-red-600 to-white shadow mt-4  pb-3 mb-6">
+<div className="card w-[490px] h-64 bg-gradient-to-t from-red-600 to-white shadow mt-4  pb-3 mb-6">
   <div className="card-body rounded-3xl">
   
   <h1 className='text-2xl text-center font-semibold text-cyan-800'>City Bank </h1>
   <h3>Key Features:</h3>
-    <ul className=" flex flex-col gap-2 text-xs w-[4500px]  ">
+    <ul className=" flex flex-col gap-2 text-xs w-[490px]  ">
       <li className='flex'> 
       <RxDotFilled />
       <p> Exclusive partner of American Express in Bangladesh, offering premium card services..</p>

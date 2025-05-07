@@ -4,6 +4,8 @@ import Carousel from './Carousel';
 import IconCard from './IconCard';
 import Services from '../components/Services';
 import Marque from '../components/Marque';
+import FaqSection from './FaqSection';
+import Reviews from './Reviews';
 
 
 const Home = () => {
@@ -14,6 +16,8 @@ const Home = () => {
            <Carousel></Carousel>
            <IconCard></IconCard>
            <Services></Services>
+           <FaqSection></FaqSection>
+           <Reviews></Reviews>
         </div>
     );
 };
