@@ -27,7 +27,7 @@ const IconCard = () => {
 
  <div className='grid grid-cols-1 lg:grid-cols-4  '>
 <div className=' '>
-<Link to="/bills">
+<Link to="/billDetails/:id">
 <img className='w-[200px] object-contain mb-5 mx-4' src={card1} alt="" />
 </Link>
 </div>

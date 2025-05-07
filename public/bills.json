@@ -1,0 +1,85 @@
+[
+    {
+      "id": 1,
+      "bill_type": "electricity",
+      "icon": "../src/assets/electricity-bill-.jpg",
+      "organization": "DESCO",
+      "organization_img":"../src/assets/card1.jpg",
+      "amount": 1850,
+      "date": "2025-06-15"
+    },
+    {
+      "id": 2,
+      "bill_type": "gas",
+      "icon": "../src/assets/gasbill.webp",
+      "organization": "Titas",
+      "organization_img":"../src/assets/titas-gas-logo-01.jpg",
+      "amount": 960,
+      "date": "2025-06-20"
+    },
+    {
+      "id": 3,
+      "bill_type": "internet",
+      "icon": "../src/assets/net-bill.webp",
+      "organization": "Robi",
+      "organization_img":"../src/assets/robi.jpg",
+      "amount": 1250,
+      "date": "2025-06-25"
+    },
+    {
+      "id": 4,
+      "bill_type": "tuition",
+      "icon": "../src/assets/tuition.jpg",
+      "organization": "Bkash",
+      "organization_img":"../src/assets/bkash.webp",
+      "amount": 4500,
+      "date": "2025-07-01"
+    },
+    {
+      "id": 5,
+      "bill_type": "water",
+      "icon": "../src/assets/waterbill.png",
+      "organization": "WASA",
+      "organization_img":"../src/assets/wasa.jpg",
+      "amount": 720,
+      "date": "2025-06-22"
+    },
+    {
+      "id": 6,
+      "bill_type": "credit card bill",
+      "icon": "../src/assets/cash-payment-icon-5.png",
+      "organization": "City Bank",
+      "organization_img":"../src/assets/City-Bank.jpg",
+      "amount": 5600,
+      "date": "2025-06-30"
+    },
+    {
+      "id": 7,
+      "bill_type": "mobile recharge",
+      "icon": "../src/assets/mb.png",
+      "organization": "Banglalink",
+      "organization_img":"../src/assets/banglalink.jpeg",
+      "amount": 300,
+      "date": "2025-06-10"
+    },
+    {
+      "id": 8,
+      "bill_type": "tv subscription",
+      "icon": "../src/assets/tv.webp",
+      "organization": "Nagad",
+      "organization_img":"../src/assets/nagad.png",
+      "amount": 550,
+      "date": "2025-06-18"
+    },
+    {
+      "id": 9,
+      "bill_type": "home rent",
+      "icon": "../src/assets/logo.png",
+      "organization": "Agrani Bank",
+      "organization_img":"../src/assets/bank1.jpg",
+      "amount": 10000,
+      "date": "2025-07-01"
+    }
+ 
+  ]
+  

@@ -1,8 +1,21 @@
-import React from 'react';
+import React, { use } from 'react';
 import logo from "../assets/img1.png"
 import { Link, NavLink } from 'react-router';
+import { AuthContext } from '../context/AuthContext';
 
 const Header = () => {
+   const {user,signOutUser}=use(AuthContext);
+   
+   const handleSignOut=()=>{
+    signOutUser()
+    .then(()=>{
+
+    })
+   .catch(()=>{
+
+   })
+   }
+
     const links =  <div className='flex gap-4'>
     <NavLink className="font-semibold text-blue-950" to="/">Home</NavLink>
     <NavLink className="font-semibold text-blue-950" to="/bills">My Bills</NavLink>
@@ -35,7 +48,15 @@ const Header = () => {
           </ul>
         </div>
         <div className="navbar-end gap-2 mr-2">
-        <Link to="/login"> <button className='btn btn-secondary btn-outline text-white'>Login</button></Link>
+         {
+          user ?  
+          (<button onClick={handleSignOut} className='btn btn-secondary 
+          btn-outline text-white'>LogOUT</button>):  
+          (<Link to="/login"> <button className='btn btn-secondary
+             btn-outline text-white'>Login</button></Link>)
+         
+         }
+        {/* <Link to="/login"> <button className='btn btn-secondary btn-outline text-white'>Login</button></Link> */}
         <Link to="/register"> <button className='btn btn-secondary btn-outline text-white'>Register</button></Link>
         </div>
       </div>
