@@ -19,7 +19,7 @@ const BillDetails = () => {
         if(!paid){
             const newBalance = balance -(singleBill.amount);
             setBalance(newBalance);
-            setPaid(false);
+            setPaid(true);
             Swal.fire({
                 title: "Transaction complete. Thank you for your payment.",
                 icon: "success",
@@ -35,6 +35,7 @@ const BillDetails = () => {
                 icon: "error",
                 draggable: true
               })
+              setBalance(10000);
            navigate("/bills")
           }
           

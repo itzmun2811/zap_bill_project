@@ -60,13 +60,15 @@ const Header = () => {
         {user ? 
     
   (<div className="dropdown dropdown-end">
-  <div tabIndex={0} role="button" className="avatar btn m-1 ">
+  <div tabIndex={0} role="button" className=" w-[80px] m-1 ">
     
-    <img className='w-24 rounded-full' src={user.photoURL} alt="" />
+    <img className='w-[80px] p-4 rounded-full' src={user.photoURL} alt="" />
     
   </div>
-  <ul tabIndex={0} className="dropdown-content menu bg-base-100 rounded-box
+  <ul tabIndex={0} className="dropdown-content menu bg-blue-800 rounded-box
    z-1 w-[180px] p-4 mb-4 pb-4  shadow-sm">
+    <li>{user.displayName}</li>
+    <li className='border-b'>{user.email}</li>
     <li>Balance = {balance} tk</li>
     <li>
     <button onClick={() => 
