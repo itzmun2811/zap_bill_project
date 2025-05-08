@@ -16,7 +16,7 @@ import { RxDotFilled } from "react-icons/rx";
 const Carousel = () => {
     return (
         <div className='mb-8 pb-8'>
-            <div className='shadow mb-6 mt-6'>
+            <div className='shadow mb-6 mt-6 w-4/5 md:w-full'>
             <h1 className='font-title font-semibold
              text-3xl text-center mt-6'>Our Trustworthy Partners</h1>
              <p className='text-center pb-6'>
@@ -29,18 +29,18 @@ const Carousel = () => {
   slidesPerView={1}
   autoplay={{delay:3000}}
 
-  className=" h-72 bg-gradient-to-r to-blue-950 from-white w-11/12 mx-auto mt-10 pt-10 mb-14 pb-12"
+  className="md:h-72 bg-gradient-to-r to-blue-950 from-white  md:w-11/12 mx-auto mt-10 pt-10 mb-14 pb-12"
 > 
   {/* swipe-1 */}
   <SwiperSlide>
-    <div className='flex justify-center pb-6 mb-12'>
+    <div className='flex flex-col md:flex-row  justify-center pb-6 md:mb-12'>
     <div>
-    <img src={bank1} alt="" className="w-[500px] mx-10 object-contain pb-20 mb-20 px-8 pt-4 " />
+    <img src={bank1} alt="" className=" w-[500px] mx-auto md:mx-10 object-contain pb-3 md:pb-20 md:mb-20 md:px-8 pt-4 " />
  </div>
 
 
 
-<div className="card w-[400px] h-64 bg-gradient-to-t from-cyan-900 to-white shadow mt-4  pb-3 mb-6">
+<div className="card w-[400px] md:h-64 bg-gradient-to-t from-cyan-900 to-white shadow mt-4  pb-3 mb-6">
   <div className="card-body rounded-3xl">
   
   <h1 className='text-2xl text-center font-semibold text-cyan-800'>BRAC Bank</h1>
@@ -96,9 +96,9 @@ const Carousel = () => {
     
 {/* swipe-2 */}
     <SwiperSlide>
-    <div className='flex justify-center pb-6 mb-12'>
+    <div className='flex flex-col md:flex-row justify-center pb-6 mb-12'>
     <div>
-    <img src={bank3} alt="" className="w-[600px] mx-10 object-contain pb-20 mb-20 px-8 pt-4 " />
+    <img src={bank3} alt="" className="w-[600px] md:mx-10 object-contain md:pb-20 md:mb-20 md:px-8 pt-4 " />
  </div>
 
 
@@ -150,9 +150,9 @@ const Carousel = () => {
 
     {/* SWIPE 3 */}
     <SwiperSlide>
-    <div className='flex justify-center pb-6 mb-12'>
+    <div className='flex flex-col md:flex-row justify-center pb-6 mb-12'>
     <div>
-    <img src={bank2} alt="" className="w-[580px] mx-10 object-contain pb-20 mb-20 px-8 pt-8 " />
+    <img src={bank2} alt="" className="w-[580px] md:mx-10 object-contain md:pb-20 md:mb-20 md:px-8 pt-8 " />
  </div>
 
 
@@ -201,9 +201,9 @@ const Carousel = () => {
  {/* swipe 4 */}
 
  <SwiperSlide>
-    <div className='flex justify-center pb-6 mb-12'>
+    <div className='flex flex-col md:flex-row justify-center pb-6 mb-12'>
     <div>
-    <img src={bank4} alt="" className="w-[350px] mx-10 object-contain pb-20 mb-20 px-8 pt-2 " />
+    <img src={bank4} alt="" className="w-[350px] md:mx-10 object-contain md:pb-20 md:mb-20 md:px-8 pt-2 " />
  </div>
 
 
@@ -213,7 +213,7 @@ const Carousel = () => {
   
   <h1 className='text-2xl text-center font-semibold text-cyan-800'>Premier Bank Limited</h1>
   <h3>Key Features:</h3>
-    <ul className=" flex flex-col gap-2 text-xs w-[4500px]  ">
+    <ul className=" flex flex-col gap-2 text-xs w-[450px]  ">
       <li className='flex'> 
       <RxDotFilled />
       <p>Full-service retail and corporate banking tailored for individual and business needs.</p>
@@ -251,9 +251,9 @@ const Carousel = () => {
 
  {/* swipe 5 */}
  <SwiperSlide>
-    <div className='flex justify-center pb-6 mb-12'>
+    <div className='flex flex-col md:flex-row justify-center pb-6 mb-12'>
     <div>
-    <img src={bank5} alt="" className="w-[500px] mx-10 object-contain pb-20 mb-20 px-8 pt-6 " />
+    <img src={bank5} alt="" className="w-[500px] md:mx-10 object-contain md:pb-20 md:mb-20 md:px-8 pt-6 " />
  </div>
 
 

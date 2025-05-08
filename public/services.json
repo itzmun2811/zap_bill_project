@@ -1,7 +1,7 @@
 [
     {
       "title": "Electricity Bill Payment",
-      "image": "../src/assets/electricity-bill-.jpg",
+      "image": "https://i.ibb.co.com/cc0FXfkd/electricity-bill.jpg",
       "features": [
         "Instant bill payment for DESCO, NESCO, PDB, and BPDB",
         "24/7 service availability",
@@ -11,7 +11,7 @@
     },
     {
       "title": "Water Bill Payment",
-      "image": "../src/assets/waterbill.png",
+      "image": "https://i.ibb.co.com/5x4fknRP/waterbill.png",
       "features": [
         "Pay WASA and municipal water bills",
         "Receive digital payment receipts",
@@ -21,7 +21,7 @@
     },
     {
       "title": "Gas Bill Payment",
-      "image": "../src/assets/gasbill.webp",
+      "image": "https://i.ibb.co.com/wbX4kH0/gasbill.webp",
       "features": [
         "Pay TITAS and other regional gas bills",
         "Monthly usage tracking",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Mobile Recharge",
-      "image": "../src/assets/mb.png",
+      "image": "https://i.ibb.co.com/PvqH8Zcc/mb.png",
       "features": [
         "All operators supported (GP, Robi, Banglalink, Teletalk)",
         "Instant top-up confirmation",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Internet Bill Payment",
-      "image": "../src/assets/net-bill.webp",
+      "image": "https://i.ibb.co.com/ycVXh0Lh/net-bill.webp",
       "features": [
         "Pay broadband and ISP bills",
         "Scheduled payment support",
@@ -51,7 +51,7 @@
     },
     {
       "title": "TV & Entertainment",
-      "image": "../src/assets/tv.webp",
+      "image": "https://i.ibb.co.com/Zz5MXkYg/tv.webp",
       "features": [
         "Pay bills for Dish, Akash, RealVU, etc.",
         "Monthly reminders",
@@ -61,7 +61,7 @@
     },
     {
       "title": "Tuition & School Fees",
-      "image": "../src/assets/tuition.jpg",
+      "image": "https://i.ibb.co.com/0V9gHMHg/tuition.jpg",
       "features": [
         "Pay tuition for partnered institutions",
         "Generate fee invoices",
@@ -71,7 +71,7 @@
     },
     {
       "title": "E-Commerce Payments",
-      "image": "../src/assets/shop.jpeg",
+      "image": "https://i.ibb.co.com/B5vjB5bv/shop.jpg",
       "features": [
         "Pay directly from your wallet",
         "Track all orders and payments",
@@ -81,7 +81,7 @@
     },
     {
       "title": "Government Fees",
-      "image": "../src/assets/gov.png",
+      "image": "https://i.ibb.co.com/m5s7PkPv/gov.png",
       "features": [
         "Pay taxes, challans, and license fees",
         "Track GR and transaction ID",

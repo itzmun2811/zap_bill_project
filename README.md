@@ -1,9 +1,11 @@
 # Bill Management Website - Zap_Bill
 -"This is a Bill Management website that helps users conveniently view, manage, and pay their utility bills in one place."
 
-#Purpose = The purpose of this project is to provide users with a centralized, user-friendly platform to manage and pay their utility bills efficiently. It eliminates the need for manual tracking by offering a digital solution where users can easily monitor their outstanding bills, filter them by category, and keep their billing information up to date.
+# Purpose
+The Purpose of this project is to provide users with a centralized, user-friendly platform to manage and pay their utility bills efficiently. It eliminates the need for manual tracking by offering a digital solution where users can easily monitor their outstanding bills, filter them by category, and keep their billing information up to date.
 
-#Live_URL =
+
+# Live_URL = https://bill-management-with-zap-bill.netlify.app/
 
 
 ## Features

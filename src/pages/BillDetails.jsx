@@ -44,7 +44,7 @@ const BillDetails = () => {
         <div className='w-11/12 mx-auto mb-16 pb-8 pt-8'>
            <h1 className='font-title font-semibold
              text-3xl text-center mt-2 pt-2'>Single Bill Details:</h1>
-             <div className='flex p-20 gap-6 justify-center items-center  bg-gray-500'>
+             <div className='flex flex-col md:flex-row p-20 gap-6 justify-center items-center  bg-gray-500'>
                 <div className='relative w-[300px] h-[200px]'>
 
                 <img className='w-full h-full '

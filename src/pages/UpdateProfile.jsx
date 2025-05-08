@@ -12,7 +12,10 @@ const UpdateProfile = () => {
         setUpdatedPhoto(photo);}
 
     return (
-        <div>
+        <div className='mx-auto w-11/12 mt-8 mb-8'>
+            <h1 className="font-title font-semibold text-xl md:text-3xl text-center mt-2 pt-2">
+          Update Profile
+        </h1>
             <form onSubmit={handleUpdateInformation}>
                 <label className="label">Name</label>
                 <input type="text" name='name' className="input" placeholder="Name" />
@@ -20,7 +23,7 @@ const UpdateProfile = () => {
                 <label className="label">Photo</label>
                 <input type="text" name="photo" className="input" placeholder="PhotoURL" />
                 <br />
-                <button type='submit' className="btn btn-primary w-full mt-4 mb-4">Update</button>
+                <button type='submit' className="btn btn-primary  mt-4 mb-4">Update</button>
                 </form>
                
         </div>

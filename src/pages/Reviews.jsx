@@ -34,7 +34,7 @@ const Reviews = () => {
   navigation
   pagination={{clickable: true}}
 
-  className=" w-2/5 mx-auto mt-10 pt-8 mb-14 pb-16 "
+  className=" w-3/4 md:w-2/5 mx-auto mt-10 pt-8 mb-14 pb-16 "
 > 
 
  

@@ -2,81 +2,81 @@
     {
       "id": 1,
       "bill_type": "electricity",
-      "icon": "../src/assets/electricity-bill-.jpg",
+      "icon":  "https://i.ibb.co.com/cc0FXfkd/electricity-bill.jpg",
       "organization": "DESCO",
-      "organization_img":"../src/assets/card1.jpg",
+      "organization_img":"https://i.ibb.co.com/TBJP5z9t/card1.jpg",
       "amount": 1850,
       "date": "2025-06-15"
     },
     {
       "id": 2,
       "bill_type": "gas",
-      "icon": "../src/assets/gasbill.webp",
+      "icon":  "https://i.ibb.co.com/wbX4kH0/gasbill.webp",
       "organization": "Titas",
-      "organization_img":"../src/assets/titas-gas-logo-01.jpg",
+      "organization_img":"https://i.ibb.co.com/zHXdBXrB/titas-gas-logo-01.jpg",
       "amount": 960,
       "date": "2025-06-20"
     },
     {
       "id": 3,
       "bill_type": "internet",
-      "icon": "../src/assets/net-bill.webp",
+      "icon": "https://i.ibb.co.com/ycVXh0Lh/net-bill.webp",
       "organization": "Robi",
-      "organization_img":"../src/assets/robi.jpg",
+      "organization_img":"https://i.ibb.co.com/PsZFnrVS/robi.jpg",
       "amount": 1250,
       "date": "2025-06-25"
     },
     {
       "id": 4,
       "bill_type": "tuition",
-      "icon": "../src/assets/tuition.jpg",
+      "icon": "https://i.ibb.co.com/0V9gHMHg/tuition.jpg",
       "organization": "Bkash",
-      "organization_img":"../src/assets/bkash.webp",
+      "organization_img":"https://i.ibb.co.com/mrsQTBTZ/bkash.webp",
       "amount": 4500,
       "date": "2025-07-01"
     },
     {
       "id": 5,
       "bill_type": "water",
-      "icon": "../src/assets/waterbill.png",
+      "icon": "https://i.ibb.co.com/5x4fknRP/waterbill.png",
       "organization": "WASA",
-      "organization_img":"../src/assets/wasa.jpg",
+      "organization_img":"https://i.ibb.co.com/3mR32DP6/wasa.jpg",
       "amount": 720,
       "date": "2025-06-22"
     },
     {
       "id": 6,
       "bill_type": "credit card bill",
-      "icon": "../src/assets/cash-payment-icon-5.png",
+      "icon": "https://i.ibb.co.com/HpM6cjrP/cash-payment-icon-5.png",
       "organization": "City Bank",
-      "organization_img":"../src/assets/City-Bank.jpg",
+      "organization_img":"https://i.ibb.co.com/GQt3kc13/City-Bank.jpg",
       "amount": 5600,
       "date": "2025-06-30"
     },
     {
       "id": 7,
       "bill_type": "mobile recharge",
-      "icon": "../src/assets/mb.png",
+      "icon": "https://i.ibb.co.com/PvqH8Zcc/mb.png",
       "organization": "Banglalink",
-      "organization_img":"../src/assets/banglalink.jpeg",
+      "organization_img":"https://i.ibb.co.com/kgkSpZ57/banglalink.jpg",
       "amount": 300,
       "date": "2025-06-10"
     },
     {
       "id": 8,
       "bill_type": "tv subscription",
-      "icon": "../src/assets/tv.webp",
+      "icon":"https://i.ibb.co.com/Zz5MXkYg/tv.webp",
       "organization": "Nagad",
-      "organization_img":"../src/assets/nagad.png",
+      "organization_img":"https://i.ibb.co.com/RkZMXvYv/nagad.png",
       "amount": 550,
       "date": "2025-06-18"
     },
     {
       "id": 9,
       "bill_type": "home rent",
-      "icon": "../src/assets/logo.png",
+      "icon": "https://i.ibb.co.com/PZf3VLKh/logo.webp",
       "organization": "Agrani Bank",
-      "organization_img":"../src/assets/bank1.jpg",
+      "organization_img":"https://i.ibb.co.com/5gW7W7XK/bank1.jpg",
       "amount": 7000,
       "date": "2025-07-01"
     }
