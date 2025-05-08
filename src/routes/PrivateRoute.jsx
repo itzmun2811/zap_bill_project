@@ -10,7 +10,7 @@ const location =useLocation();
 
 
 if(loading){
-<p><span className="loading loading-bars loading-xl"></span></p>
+ <p><span className="loading loading-bars loading-xl"></span></p>
 }
 
 if(!user){

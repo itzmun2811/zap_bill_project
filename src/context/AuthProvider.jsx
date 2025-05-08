@@ -7,6 +7,9 @@ const AuthProvider = ({children}) => {
    const [user,setUser] =useState(null);
    const [loading,setLoading] = useState(true);
    const [balance,setBalance] = useState(10000);
+   const [error,setError] = useState('');
+   const [updatedName,setUpdatedName]=useState(null);
+   const [updatedPhoto,setUpdatedPhoto]=useState(null);
    const googleProvider = new GoogleAuthProvider();
 
     const createUser =(email,password)=>{
@@ -52,8 +55,11 @@ const AuthProvider = ({children}) => {
      createUser,
      logInUser,
      signOutUser,
-     googleSignIn
-
+     googleSignIn,
+    error,
+    setError,
+    updatedName,setUpdatedName,
+    updatedPhoto,setUpdatedPhoto
     }
     return (
         <AuthContext value={userInfo}>

@@ -7,7 +7,7 @@ import { sendPasswordResetEmail } from 'firebase/auth';
 import { auth } from '../firebase/firebase.init';
 
 const Login = () => {
-    const {logInUser,googleSignIn} =use(AuthContext);
+    const {logInUser,googleSignIn,error,setError} =use(AuthContext);
     const location = useLocation();
     const navigate = useNavigate();
     const emailRef =useRef();
@@ -29,6 +29,8 @@ const Login = () => {
              })
              .catch(error=>{
                 console.log(error)
+                const errorMessage = error.message;
+        setError(errorMessage);
              })
 
            }
@@ -40,6 +42,7 @@ const Login = () => {
           })
           .catch(error=>{
             console.log(error)
+
           })
            }
            const handleForgetPassword=()=>{
@@ -90,6 +93,11 @@ const Login = () => {
                         Go Back To Home
                      </button>
                     </Link>
+
+                    {error && <p className=' w-[250px] text-red-500'>
+                    {error}
+                 </p>
+              }
                    </div>
                  </div>
                </div>

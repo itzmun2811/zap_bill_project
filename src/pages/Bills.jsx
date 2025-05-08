@@ -1,16 +1,47 @@
-import React from 'react';
-import { Navigate } from 'react-router';
+import React, { useState } from 'react';
+
 import { Link, useLoaderData } from 'react-router';
 
 const Bills = () => {
     const billData =useLoaderData();
+    const[filteredbill,setFilteredBill] =useState(billData);
+    const[selectedBill,setSelectedBill] =useState("All");
+    
+
+
+     
+    const handlefilteredBill = (e) => {
+        const selected = e.target.value;
+        setSelectedBill(selected);
+      
+        if (selected === "All") {
+          setFilteredBill(billData);
+        } else {
+          const filtered = billData.filter((bill) => bill.bill_type.toLowerCase() === selected.toLowerCase());
+          setFilteredBill(filtered);
+        }
+      };
+
+
+  
+console.log(selectedBill)
     return (
         <div>
            <h1 className='font-title font-semibold
              text-3xl text-center mt-2 pt-2'>Your Total Bills Are Here</h1>
+
+
+   <select onChange={handlefilteredBill} value={selectedBill}>
+<option value="All">All</option>
+<option value="electricity">Electricity</option>
+<option value="water">Water</option>
+   </select>
+  
+
+
             <div className='grid grid-cols-1 lg:grid-cols-3 gap-4 justify-center items-center'>
             {
-                billData.map(bill=>
+                filteredbill.map(bill=>
                     <div>
 
                         <div className="card">
@@ -46,8 +77,10 @@ const Bills = () => {
             }
             </div>
            
+           
         </div>
-    );
-};
+        
+    )};
+
 
 export default Bills;

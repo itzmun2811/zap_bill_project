@@ -1,4 +1,4 @@
-import React, { use } from 'react';
+import React, { use, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../context/AuthContext';
 import Swal from 'sweetalert2';
@@ -10,7 +10,8 @@ import { auth } from '../firebase/firebase.init';
 
 const Register = () => {
 
-   const {createUser,user,googleSignIn}=use(AuthContext);
+   const {createUser,user,googleSignIn,error,setError}=use(AuthContext);
+   const [success,setSuccess] = useState(false);
    const location = useLocation();
    const navigate = useNavigate();
 
@@ -23,13 +24,23 @@ const Register = () => {
      const photo = e.target.photo.value;
      const email = e.target.email.value;
      const password = e.target.password.value;
+     const validPassword = /^(?=.*[a-z])(?=.*[A-Z]).{6,}/;
+     setSuccess(false);
+     setError("");
+
+      if (!validPassword.test(password)){
+       setError("Password must have one Uppercase,one Lowercase and length 6 or more")
+       return;
+      }
      createUser(email,password)
      .then(result=>{
        console.log(result.user)
-        Swal.fire({
-            title: " Hooray! You've successfully registered. Let's get started!!!",
-            icon: "success",
-            draggable: true});
+       setSuccess("successfully resistererd!!")
+       navigate(location?.state || "/");
+        // Swal.fire({
+        //     title: " Hooray! You've successfully registered. Let's get started!!!",
+        //     icon: "success",
+        //     draggable: true});
 
             const profile = {
                 displayName : name,
@@ -41,11 +52,12 @@ const Register = () => {
                 alert("Your Profile has been updated")
             })
             .then(error=>{
-                console.log(error)
+                
+             console.log(error);
             })
 
            
-            navigate(location?.state || "/");
+        
 
 
      })
@@ -55,7 +67,8 @@ const Register = () => {
        
     
      .catch(error=>{
-        console.log(error)
+        const errorMessage = error.message;
+        setError(errorMessage);
      })
     }
 
@@ -89,7 +102,6 @@ const Register = () => {
                 <br />
                 <label className="label">Password</label>
                 <input type="password" name='password' className="input" placeholder="Password" />
-                
                 <button type='submit' className="btn btn-primary w-full mt-4 mb-4">Register</button>
 
                 <p>Already have an account? <Link to="/login" className='text-blue-400 font-bold m-1'>Login</Link>Now</p>
@@ -102,6 +114,16 @@ const Register = () => {
 </button>
                 </div>
               </form>
+
+              {error && <p className=' w-[250px] text-red-500'>
+                    {error}
+                 </p>
+              }
+              {
+                success && <p className='w-[80px] text-green-600'>
+                {error}
+             </p>
+              }
             </div>
           </div>
         </div>

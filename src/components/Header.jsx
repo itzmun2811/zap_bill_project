@@ -65,15 +65,15 @@ const Header = () => {
     <img className='w-[80px] p-4 rounded-full' src={user.photoURL} alt="" />
     
   </div>
-  <ul tabIndex={0} className="dropdown-content menu bg-blue-800 rounded-box
-   z-1 w-[180px] p-4 mb-4 pb-4  shadow-sm">
+  <ul tabIndex={0} className="dropdown-content menu bg-gray-400 rounded-box
+   z-1 w-[180px] p-4 mb-4 pb-4 text-white shadow-sm">
     <li>{user.displayName}</li>
-    <li className='border-b'>{user.email}</li>
+    <li className='border-b pb-4'>{user.email}</li>
     <li>Balance = {balance} tk</li>
     <li>
     <button onClick={() => 
             handleSignOut()} className='btn btn-primary 
-     text-white mt-4 '>Logout</button>
+     text-white mt-2 '>Logout</button>
 
     </li>
   </ul>
