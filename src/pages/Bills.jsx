@@ -7,9 +7,6 @@ const Bills = () => {
     const[filteredbill,setFilteredBill] =useState(billData);
     const[selectedBill,setSelectedBill] =useState("All");
     
-
-
-     
     const handlefilteredBill = (e) => {
         const selected = e.target.value;
         setSelectedBill(selected);
@@ -35,6 +32,14 @@ console.log(selectedBill)
 <option value="All">All</option>
 <option value="electricity">Electricity</option>
 <option value="water">Water</option>
+<option value="gas">Gas</option>
+<option value="internet">Internet</option>
+<option value="tuition">Tuition</option>
+<option value="credit card bill">Credit Card</option>
+<option value="mobile recharge">Mobile Recharge</option>
+<option value="tv subscription">TV</option>
+<option value="home rent">Rent</option>
+
    </select>
   
 
